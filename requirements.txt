@@ -1,0 +1,19 @@
+# BilibiliDownloader 相依套件
+# 安裝指令：pip install -r requirements.txt
+
+# UI 框架
+nicegui>=1.4.0
+
+# B 站 API 請求（download_info.py、video_info.py、bangumi_info.py）
+requests>=2.28.0
+
+# QR Code 生成（掃碼登入功能）
+qrcode[pil]>=7.0
+
+# 以下為 Python 標準函式庫，無需安裝：
+#   xmlrpc.client  — Aria2 XML-RPC 通訊
+#   json           — 設定檔讀寫
+#   os / sys       — 系統操作
+#   importlib      — 動態重載模組
+#   threading      — 多執行緒（tkinter ui.py 使用）
+#   asyncio        — 非同步（NiceGUI app.py 使用）
